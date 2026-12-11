@@ -1,0 +1,12 @@
+# build output
+firmware/.pio/
+sim/build/
+sim/out/
+dist/
+__pycache__/
+*.pyc
+# never commit secrets or local settings
+.env
+*.local
+.vscode/
+.idea/
