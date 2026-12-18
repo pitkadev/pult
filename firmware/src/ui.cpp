@@ -83,14 +83,14 @@ int kindIcon(const std::string &k) {
 Color kindColor(const std::string &k) {
   if (k == "power" || k == "off") return BAD;
   if (k == "on") return GOOD;
-  if (k == "red") return 0xFF5555;
-  if (k == "green") return 0x44DD77;
-  if (k == "blue") return 0x4D8DFF;
-  if (k == "yellow") return 0xFFD23F;
+  if (k == "red") return 0xD04848;
+  if (k == "green") return 0x36B562;
+  if (k == "blue") return 0x3F74D0;
+  if (k == "yellow") return 0xD0AC34;
   if (k == "white") return WHITE;
-  if (k == "cool") return 0x5AC8FA;
-  if (k == "heat" || k == "temp+") return 0xFF9A3D;
-  if (k == "temp-") return 0x5AC8FA;
+  if (k == "cool") return 0x48A4CC;
+  if (k == "heat" || k == "temp+") return 0xD07C30;
+  if (k == "temp-") return 0x48A4CC;
   return 0;
 }
 
